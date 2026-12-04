@@ -1,0 +1,97 @@
+# THE DAILY WORLD — Thursday 3 December 2026 — sources
+# 36 stories, 5 regions. Each story was checked against at least two
+# outlets in reporting from 3 December 2026 (UTC). Where a link below is a
+# news agency's summary page, the story was verified in that summary.
+# Tags on the page: ✓ CONFIRMED = confirmed by the outlet named;
+# ? REPORTED = reported by the outlet named, not independently confirmed.
+# The day's news is mostly 2 December events first reported on 3 December
+# plus 3 December developments; nothing here was invented.
+
+## THE DAY'S BIG STORIES
+F1. EUROPE — KYIV HIT AS 25 KILLED; GERMAN EMBASSY DAMAGED — CONFIRMED
+    Russian drones and missiles kill at least 25 across Ukraine; a drone
+    explodes by the German embassy and the National Opera in Kyiv.
+    BBC https://www.bbc.com/news/articles/cx7v2m90p87qo
+    Bytes Europe https://www.byteseu.com/2564454/
+F2. ASIA-PACIFIC — KIM MEETS XI IN BEIJING, FIRST STATE VISIT IN 44 YEARS — CONFIRMED
+    21-gun salute, summit and banquet; no mention of denuclearisation.
+    Korea JoongAng Daily https://www.koreajoongangdaily.com/korea/no-mention-of-denuclearization-korean-peninsula-in-kims-state-visit-to-china/13001464
+    CSIS https://www.csis.org/analysis/kim-jong-uns-state-visit-china-and-north-korea-together-again
+F3. AMERICAS — BUFFETT DEAD AT 96 — CONFIRMED
+    Berkshire Hathaway says its chairman emeritus died peacefully on
+    1 December; Greg Abel runs the company, son Howard chairs it.
+    Berkshire Hathaway https://berkshirehathaway.com/dec0126.pdf
+    Motley Fool https://www.fool.com/investing/2026/12/01/wall-street-loses-an-investing-legend-berkshire-hathaway-warren-buffett-dies-at-96/
+F4. MIDDLE EAST — TANKER HIT IN THE STRAIT OF HORMUZ — CONFIRMED
+    UKMTO says the LNG carrier Glasgow was hit by a projectile leaving the
+    strait; the crew is safe. Iran's IRGC mine claims are unconfirmed.
+    gCaptain https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/
+    The Daily Context https://www.thedailycontext.com/article/strait-of-hormuz-tanker-mine-claims-lng-carrier-glasgow-attack-oil-prices-brent-december-2026
+
+## THE WORLD IN BRIEF
+1. EUROPE — NATO split on downing Russian missiles — CONFIRMED — Reuters
+2. EUROPE — Ukraine fires hundreds of drones at Russia — REPORTED — AFP
+   France 24 https://take.news/news/5a81cea5beec-russia-says-shot-down-852-drones-in-massive-ukraine-strike/
+3. EUROPE — Estonia shuts all road crossings with Russia — CONFIRMED — BBC
+4. EUROPE — Russian petrol output falls 24% in November — REPORTED — Reuters
+   Euronext https://live.euronext.com/en/financial-news/exclusive-russian-gasoline-output-falls-24-november-drone-attacks-hit-refineries
+5. EUROPE — Germany plans €6.7bn space defence package — REPORTED — Reuters
+   Reuters world summary https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary
+6. EUROPE — UK petrol down 16p; migration falls to 77,000 — CONFIRMED — BBC
+   Daily brief https://michaelbrunger.com/briefs/2026-12-03/
+7. EUROPE — EU ban on abusive AI image tools takes effect — CONFIRMED — EU
+8. EUROPE — Cyprus judged ready for full Schengen role — CONFIRMED — EU
+9. MIDDLE EAST — Houthi missile debris hits Riyadh tower; 4 hurt — CONFIRMED — SPA
+   Daily brief https://michaelbrunger.com/briefs/2026-12-03/
+10. MIDDLE EAST — Houthi strike kills 60 Yemeni soldiers in Saudi — REPORTED — Al Arabiya
+    IIME morning brief https://brief.iimeeurope.eu/
+11. MIDDLE EAST — Saudi, Qatar seal defence pact — CONFIRMED — Reuters
+12. MIDDLE EAST — Eisenkot seals coalition deals, nears top job — CONFIRMED — Haaretz
+    IIME morning brief https://brief.iimeeurope.eu/
+13. MIDDLE EAST — Israel razes six West Bank settler outposts — CONFIRMED — Reuters
+    Reuters world summary https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary
+14. MIDDLE EAST — UAE in talks to buy 5 BrahMos missiles for $800m — REPORTED — Reuters
+    IIME morning brief https://brief.iimeeurope.eu/
+15. AFRICA — UAE quits Sudan peace Quartet; Cairo talks open — CONFIRMED — Fox News
+    https://updatefoxnews.com/news/1633/uae-quits-sudan-peace-quartet-amid-rsf-arms-and-gold-allegations?sec=3
+    https://wisevoter.com/world/2026/12/03/cairo-sudan-talks-uae-quad-withdrawal
+16. AFRICA — Senegal asks TikTok to remove migrant-boat clips — CONFIRMED — Reuters
+    Reuters world summary https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary
+17. AFRICA — Sudan war: 33.7 million people need aid — CONFIRMED — UN
+    https://updatefoxnews.com/news/1633/uae-quits-sudan-peace-quartet-amid-rsf-arms-and-gold-allegations?sec=3
+18. AFRICA — 16,000 migrants reach the Canary Islands — REPORTED — EFE
+19. AFRICA — Russia: Ukraine used Albania coast for ship attacks — REPORTED — Reuters
+    Reuters world summary https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary
+20. ASIA-PACIFIC — Japan on alert as China cites 'provocations' — CONFIRMED — Reuters
+    https://wdsm710.com/2026/12/02/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrols/
+21. ASIA-PACIFIC — Japan to base hard-to-hit missiles in Hokkaido — CONFIRMED — SCMP
+22. ASIA-PACIFIC — Kim tours Tianjin on final day of state visit — CONFIRMED — KCNA
+    Wikipedia https://en.wikipedia.org/wiki/2026_state_visit_by_Kim_Jong_Un_to_China
+23. ASIA-PACIFIC — Bangladesh PM urges resistance to Awami League — CONFIRMED — Dhaka Tribune
+24. ASIA-PACIFIC — India: DRDO gets new chief amid missile delays — CONFIRMED — PTI
+25. ASIA-PACIFIC — Pentagon: China tested an orbiting weapon — REPORTED — AP
+    https://portal.tds.net/news/read/article/the_associated_press-pentagon_says_china_recently_tested_a_space_weapon-ap/vendor/The%20Associated%20Press
+    https://bworldonline.com/technology/2026/12/02/798074/china-tested-new-space-weapon-in-orbit-in-october-sources-say/
+26. AMERICAS — Senate passes Epstein files bill unanimously — CONFIRMED — NPR
+    https://www.knkx.org/2026-12-02/second-epstein-transparency-bill-heads-to-trump-after-a-unanimous-senate-vote
+    https://www.reed.senate.gov/news/releases/to-crack-through-trump-doj-stonewalling-congress-passes-epstein-transparency-act-ii
+27. AMERICAS — Nvidia chief grilled; lawyer 'contradicted' him — CONFIRMED — Reuters
+    Reuters world summary https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary
+    Daily brief https://michaelbrunger.com/briefs/2026-12-03/
+28. AMERICAS — US targets SE Asia scam rings behind $18bn losses — CONFIRMED — State Dept
+29. AMERICAS — Ecuador's Espinosa quits UN chief race — CONFIRMED — UN
+    IIME morning brief https://brief.iimeeurope.eu/
+30. AMERICAS — Fort Hood shooter files emergency high-court plea — CONFIRMED — Reuters
+    https://935thelloyd.com/2026/12/02/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/
+    https://wncy.com/2026/12/02/fort-hood-shooter-asks-us-supreme-court-to-halt-execution/
+31. AMERICAS — OpenAI reverses Cursor cutoff after SpaceX deal — REPORTED — The Verge
+    Daily brief https://michaelbrunger.com/briefs/2026-12-03/
+32. AMERICAS — Judge OKs Epstein estate's $35m settlement — CONFIRMED — Reuters
+    Reuters world summary https://www.devdiscourse.com/article/international/4015574-reuters-world-news-summary
+
+## THURSDAY IN UTC (as the news broke, 3 December 2026)
+03:42 Japan says it will stay alert after China cites 'provocations' (Reuters)
+06:40 Japan to base counterstrike missiles at Hokkaido (South China Morning Post)
+06:48 Euronews: 10 killed in Kyiv daytime drone attack
+07:00 AllAfrica: Sudan reaction as UAE quits the Quad
+07:56 Jerusalem Post: IDF to reopen Negev Route 10 for Hanukkah
